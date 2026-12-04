@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "修复了一些掉落",
+  "changelog": "",
   "conflicts": [
     "npc-loot-rules-261028",
     "npc-loot-rules"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.5/better-loot-1.1.5.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.6/better-loot-1.1.6.zip"
     }
   ],
   "evejsVersions": [
@@ -44,7 +44,7 @@
   ],
   "history": [],
   "id": "better-loot",
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
   "readme": [
     "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
     "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -60,12 +60,12 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
   "requiresRestart": true,
-  "sha256": "fcea47dc72f0daa1d3a5642ac9055e904ff6a1ce76dd5c5c488e77ba41bc4f6c",
-  "sizeBytes": 472831,
+  "sha256": "b4a1f21e77bbfa0ac8a8ef533375d04fd4cedfd822240afc316bc8f3fb2b0ebb",
+  "sizeBytes": 476292,
   "tags": [
     "掉落",
     "平衡",
     "修复"
   ],
-  "version": "1.1.5"
+  "version": "1.1.6"
 }
