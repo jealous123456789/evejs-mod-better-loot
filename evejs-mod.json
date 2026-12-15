@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "",
+  "changelog": "修正bug",
   "conflicts": [
     "npc-loot-rules-261028",
     "npc-loot-rules"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.10/better-loot-1.1.10.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.11/better-loot-1.1.11.zip"
     }
   ],
   "evejsVersions": [
@@ -60,12 +60,12 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
   "requiresRestart": true,
-  "sha256": "c10deaeb86ea516ad393197ded7c03ab5f5c0bbf6fadd48dbd16a18ba0aca7f1",
-  "sizeBytes": 497453,
+  "sha256": "e2a7bd8b3ef33a4ec86acec53583a01d1c300f123649d2149ff819ce5d1dd443",
+  "sizeBytes": 497451,
   "tags": [
     "掉落",
     "平衡",
     "修复"
   ],
-  "version": "1.1.10"
+  "version": "1.1.11"
 }
