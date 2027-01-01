@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "伴随海盗要塞掉落修改",
+  "changelog": "伴随补充海盗要塞修改掉落",
   "conflicts": [
     "npc-loot-rules-261028",
     "npc-loot-rules"
@@ -61,8 +61,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
   "requiresRestart": true,
-  "sha256": "9e118ab4e66e1d6917d8e0a6580f6868b8a1e125ec2185b511f3b3d03a13a5ca",
-  "sizeBytes": 655724,
+  "sha256": "885331d6f4dcdbd2b6909afc29b1a19068c7c4b3f8c801415bc3f4318f9c799f",
+  "sizeBytes": 655723,
   "tags": [
     "掉落",
     "平衡",
