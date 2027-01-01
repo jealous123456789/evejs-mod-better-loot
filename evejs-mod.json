@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "玩法",
-  "changelog": "伴随索迪约掉落更新",
+  "changelog": "伴随海盗要塞掉落修改",
   "conflicts": [
     "npc-loot-rules-261028",
     "npc-loot-rules"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.17/better-loot-1.1.17.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.18/better-loot-1.1.18.zip"
     }
   ],
   "evejsVersions": [
@@ -45,7 +45,7 @@
   ],
   "history": [],
   "id": "better-loot",
-  "publishedAt": "2026-12-28",
+  "publishedAt": "2027-01-01",
   "readme": [
     "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
     "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -61,12 +61,12 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
   "requiresRestart": true,
-  "sha256": "d663a91e8b0f7a8414cb58b2097e4f99cf3fda48d5e717d69c9f83f23c95e05b",
-  "sizeBytes": 603392,
+  "sha256": "58940bcfce54e7e1573ed118cd6f252bfca593d9f878eb083b4caded0e826199",
+  "sizeBytes": 655725,
   "tags": [
     "掉落",
     "平衡",
     "修复"
   ],
-  "version": "1.1.17"
+  "version": "1.1.18"
 }
